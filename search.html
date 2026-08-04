@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>HRMS Employee Search</title>
+
+<link rel="stylesheet" href="search.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>HRMS Employee Search</h1>
+
+<div class="search-row">
+    <input type="text" id="hrpnInput" placeholder="HRPN">
+    <input type="text" id="mobileInput" placeholder="Mobile No">
+    <input type="text" id="nameInput" placeholder="Name (First / Middle / Last)">
+    <button id="searchBtn">Search</button>
+    <button id="clearBtn" class="secondary">Clear</button>
+</div>
+
+<div id="status"></div>
+
+<div class="table-wrap">
+<table id="resultsTable">
+    <thead>
+    <tr>
+        <th>Sr No</th>
+        <th>HRPN</th>
+        <th>First Name</th>
+        <th>Middle Name</th>
+        <th>Last Name</th>
+        <th>DOB</th>
+        <th>PanCard</th>
+        <th>GPF/NPS</th>
+        <th>Bank Account</th>
+        <th>IFSC</th>
+        <th>Basic Pay</th>
+        <th>Mobile No</th>
+        <th>Email</th>
+    </tr>
+    </thead>
+    <tbody id="resultsBody"></tbody>
+</table>
+</div>
+
+</div>
+
+<script src="search.js"></script>
+
+</body>
+</html>
