@@ -85,11 +85,6 @@ function renderRows(rows) {
             <td>${escapeHtml(r.middle_name)}</td>
             <td>${escapeHtml(r.last_name)}</td>
             <td>${escapeHtml(r.dob)}</td>
-            <td>${escapeHtml(r.pancard)}</td>
-            <td>${escapeHtml(r.gpf_nps)}</td>
-            <td>${escapeHtml(r.bank_account)}</td>
-            <td>${escapeHtml(r.ifsc)}</td>
-            <td>${escapeHtml(r.basic_pay)}</td>
             <td>${escapeHtml(r.mobile_no)}</td>
             <td>${escapeHtml(r.email)}</td>
         </tr>
