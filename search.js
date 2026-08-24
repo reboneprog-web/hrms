@@ -1,8 +1,8 @@
 // ===============================
 // Supabase Configuration
 // ===============================
-const SUPABASE_URL = "https://fkpdcisqoxcufltcthvk.supabase.co";
-const SUPABASE_KEY = "sb_publishable_hl6DLMlazVS91kfG9XPaOQ_SPGtmKaZ";
+const SUPABASE_URL = "https://vinqcvzikcfpxafqnmpp.supabase.co";
+const SUPABASE_KEY = "sb_publishable_hoOjmOLjI-Sm79J3abnhjg_FTuHZOU7";
 const TABLE_NAME = "employee";
 
 const supabaseClient = window.supabase.createClient(
