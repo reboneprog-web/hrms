@@ -8,6 +8,7 @@
 
 <link rel="stylesheet" href="search.css">
 
+<!-- Supabase JS Library -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
 </head>
@@ -18,15 +19,27 @@
 
 <h1>HRMS Employee Search</h1>
 
+<!-- સિંગલ સર્ચ રો -->
 <div class="search-row">
     <input type="text" id="hrpnInput" placeholder="HRPN">
     <input type="text" id="mobileInput" placeholder="Mobile Number">
     <input type="text" id="nameInput" placeholder="Name (First / Middle / Last)">
     <button id="searchBtn">Search</button>
     <button id="clearBtn" class="secondary">Clear</button>
+    <button id="toggleMultiBtn" class="secondary">Multiple HRPN</button> <!-- ૧. મલ્ટીપલ સર્ચ સેક્શન ડિસ્પ્લે/હાઇડ કરવા માટેનું બટન -->
+</div>
+<!-- ૨. મલ્ટીપલ HRPN સર્ચ કન્ટેનર (શરૂઆતમાં display: none રહેશે) -->
+<div id="multiSearchContainer" class="search-row" style="display: none; margin-top: 15px; flex-direction: column; align-items: flex-start; border: 1px dashed #007bff; padding: 15px; border-radius: 6px; background-color: #f8f9fa;">
+    <label for="multiHrpnInput"><strong>Enter multiple HRPN numbers (separate by comma or new line):</strong></label>
+    <textarea id="multiHrpnInput" rows="4" style="width: 100%; margin-top: 8px; padding: 10px; border: 1px solid #ccc; border-radius: 4px;" placeholder="દા.ત.&#10;HRPN001&#10;HRPN002&#10;HRPN003"></textarea>
+    
+    <div style="margin-top: 10px;">
+        <button id="multiSearchBtn">Multiple HRPN Search</button>
+        <button id="multiClearBtn" class="secondary">Clear Text</button>
+    </div>
 </div>
 
-<div id="status"></div>
+<div id="status" style="margin-top: 15px; font-weight: bold;"></div>
 
 <div class="table-wrap">
 <table id="resultsTable">
@@ -40,6 +53,7 @@
         <th>DOB</th>
         <th>Mobile No</th>
         <th>Email</th>
+        <th>Postion</th>
     </tr>
     </thead>
     <tbody id="resultsBody"></tbody>
